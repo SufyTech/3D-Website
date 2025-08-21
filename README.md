@@ -1,12 +1,30 @@
-# React + Vite
+# 🚀 3D Interactive Website  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **stunning, responsive 3D website** built with **React, TailwindCSS, and Spline** — designed to showcase creativity, modern UI/UX, and immersive web experiences.  
+✨ Perfect for portfolios, startups, and innovative digital products.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features  
+- 🎨 **3D Design & Animations** powered by Spline  
+- 📱 **Responsive** across devices (mobile, tablet, desktop)  
+- ⚡ **Optimized** and deployed with Vercel  
 
-## Expanding the ESLint configuration
+## 🔗 Live Demo  
+👉 [Visit the Website](https://go3d.vercel.app)  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack  
+- **React.js**  
+- **Spline (3D)**  
+- **Tailwind CSS**  
+- **Vercel (Hosting)**  
+
+## 📸 Preview  
+
+### 💻 Desktop  
+![Desktop Preview](./assets/desktop.preview.png)  
+
+### 📱 Mobile  
+![Mobile Preview](./assets/mobile.preview.png)  
+
+---
+✨ Designed to showcase modern 3D web experiences. Perfect for portfolios, startups, and creative projects.
